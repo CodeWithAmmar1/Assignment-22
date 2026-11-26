@@ -1,7 +1,7 @@
 ## Dashboard Preview
 
 <img width="660" height="351" alt="ezgif com-video-to-gif-converter" src="https://github.com/user-attachments/assets/82e07e00-f034-42b1-8331-96c4f7ffdc18" />
----
+
 
 ## Key Insights
 
